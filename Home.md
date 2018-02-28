@@ -25,10 +25,11 @@ The subproblems are represented with the class [Node](https://github.com/ousaidu
 It has a member of the class LP which represents the relaxed LP associated to the subproblem.
 
 ## The branch and bound tree
-It is implemented as a linked list of [Node](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/node.hpp).
+It is implemented as a linked list of [Nodes](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/node.hpp).
 
 ## The solving process
 The solving happens in the [BranchandBound class](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/branchandbound.hpp).
 This class has members of the class [MBP](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/MBP.hpp) in which the problem data is stored, [Tree](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/tree.hpp) for the branch and bound tree.
 A strategy for branching can also be specified default being breadth first search.
+A time limit can also be specified after which the solving is suspended and the best actual solution output
 
