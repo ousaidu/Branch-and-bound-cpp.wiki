@@ -9,6 +9,7 @@ Minimize c<sup>T</sup>x
      <p>Ax &ge; b
      <p>x &ge; 0
      <p>and x<sub>i</sub> in {0,1} for i = 1,...,p
+
 ## The Branch and Bound Method:
 For more information on branch and bound please check the [slides](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/praktikum.pdf) of the presentation.
 # The Implementation
