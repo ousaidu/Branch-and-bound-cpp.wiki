@@ -29,5 +29,6 @@ It is implemented as a linked list of [Node](https://github.com/ousaidu/Branch-a
 
 ## The solving process
 The solving happens in the [BranchandBound class](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/branchandbound.hpp).
-This class has members of the class [MBP](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/MBP.hpp) in which the problem data is stored, [Tree](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/tree.hpp) for the branch and bound tree a strategy for branching can also be specified default being breadth first search.
+This class has members of the class [MBP](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/MBP.hpp) in which the problem data is stored, [Tree](https://github.com/ousaidu/Branch-and-bound-cpp/blob/master/src/tree.hpp) for the branch and bound tree.
+A strategy for branching can also be specified default being breadth first search.
 
