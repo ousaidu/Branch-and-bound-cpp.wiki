@@ -20,5 +20,5 @@ class MBP
 	//Indexes of binary variables
 	std::vector<int> bin_vars;
 ```
-<p>The data of the MBP problem is stored inside this class.
-The constraints, the objective function, the matrix of the problem and the indexes of binary variables are stored in with this class.
+The data of the MBP problem is stored inside this class.
+<p>The constraints, the objective function, the matrix of the problem and the indexes of binary variables are stored in with this class.
