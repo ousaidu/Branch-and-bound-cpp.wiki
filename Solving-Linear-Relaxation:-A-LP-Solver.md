@@ -100,6 +100,7 @@ void LP::addVarToLP(VarType vType, double objective)
 		
 	}
 ```
+The scip methods  SCIPcreateVar() and SCIPaddVar() are used.
 # Add Constraint to the scip problem
 ```cpp
 SCIP_CONS* scip_cons;
@@ -123,6 +124,14 @@ SCIP_CONS* scip_cons;
 			Cons *temp = new Cons(GREATER_EQUAL, val, n_cons);
 			cons.push_back(temp);
 ```
+We create constraints with
+```cpp
+SCIPcreateConsLinear()
+```
+For each variable we add the its coefficient in the line corresponding to this constraint.
+```cpp
+SCIPaddCoefLinear()
+```
 # Solving the SCIP problem
 The solve method is called to this effect.
 ```cpp
@@ -138,3 +147,4 @@ SCIPgetSolOrigObj(scip, sol);
 To solve the scip problem and access to the value of the variables of the optimal solution and the optimal objective value.
 # Display the solution
 The method void LP::displaySol() is called to this effect.
+It displays the solution computed using SCIPs methods.
