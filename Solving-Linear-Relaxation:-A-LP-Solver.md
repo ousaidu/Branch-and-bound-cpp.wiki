@@ -129,7 +129,7 @@ We create constraints with
 ```cpp
 SCIPcreateConsLinear()
 ```
-For each variable we add the its coefficient in the line corresponding to this constraint.
+For each variable we add its coefficient in the line corresponding to this constraint.
 ```cpp
 SCIPaddCoefLinear()
 ```
