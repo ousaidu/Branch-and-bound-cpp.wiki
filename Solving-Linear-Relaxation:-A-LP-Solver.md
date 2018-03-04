@@ -1,7 +1,8 @@
 # Solving linear relaxation with SCIP
 We wrote  a scip LP solver.
 <p>We start with an empty LP then add the variables then the constraints.
-The class LP.
+<p>The class LP.
+
 ```cpp
 private:
 
