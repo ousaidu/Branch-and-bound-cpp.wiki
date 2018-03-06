@@ -32,10 +32,10 @@ private:
 	//The time of solving in seconds
 	double duration;
 ```
-The tree member is a pointer to the Branch and Bound tree which is a linked list of Nodes.
+The tree attribute is a pointer to the Branch and Bound tree which is a linked list of Nodes.
 
 ## The problem data
-the problem data is contained in the member
+the problem data is contained in the attribute
 ```cpp
 MBP* problem
 ```
