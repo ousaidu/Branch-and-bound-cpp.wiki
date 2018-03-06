@@ -48,8 +48,9 @@ We are given a Node.We first find the Variable that should be branched on with t
 int BranchandBound::getVarToBranch(Node* n)
 
 ```
-Since the variables are always branched in the same order we just find the number of variables that have been branched on the node.
+Since the variables are always branched in each path in the same order we just need the number of variables that have been branched on the node.
 <p>Which can be found by checking the number of constaints of the LP associated to the Node.
+
 ```cpp
                 std::vector<double> temp;
 		temp.resize(this->problem->getNvar());
@@ -65,4 +66,41 @@ Since the variables are always branched in the same order we just find the numbe
 		}
 ```
 ## Bounding
-
+After the linear relaxation of a Node has been solved compare the optimal solution with the lower and upper bound and in the appropriate case prune the node  and set new upper bound if appropriate in this case.
+Node* BranchandBound::bestNode is set to this Node.
+```cpp
+if(this->isFeasible(n))
+             {
+			      //if the optimal solution of the subproblem is feasible and less than the upper bound
+			      //we prune the node.And its objective value is the new upper bound
+			     
+				  if(opt < *(this->upperBound))
+				  {
+					    delete upperBound; 
+						upperBound = new double(opt);
+						tree->setBestNode(n);
+						n->getLp()->displaySol();
+						...
+						
+				  }
+				  n->prune();
+				  
+					    
+			 }    
+					        
+						
+		}
+```
+## The BranchandBound::solve() Method
+The solving of the 0-1 Integer Programming problem happens inside this method.
+First the original problem is relaxed then solved.
+It is then added to a candidate List the next steps depend on the branching Strategy.
+### BFS Branching strategy
+In each step all the candidates in the List(which all have same level starting from root) are branched on and the subproblems we get are bounded then added to a new candidate list.
+### MLB Branching strategy
+In each step the problem with the lowest lower bound is chosen and branched on.
+## Outputting the solution
+This is done with:
+```cpp
+void BranchandBound::showOptSol()
+```
