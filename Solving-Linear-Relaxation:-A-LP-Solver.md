@@ -148,4 +148,4 @@ SCIPgetSolOrigObj(scip, sol);
 To solve the scip problem and access to the value of the variables of the optimal solution and the optimal objective value.
 # Display the solution
 The method void LP::displaySol() is called to this effect.
-It displays the solution computed in the LP::solve() method.
+<p>It displays the values computed in the LP::solve() method.
