@@ -19,7 +19,7 @@ private:
     Node* right;
     //Is this node pruned
     bool pruned;
-    //Are we done with this node
+    //Has this node been solved and completely branched
     bool processed;
 	
 	//To store the Values of the variables in a solution
